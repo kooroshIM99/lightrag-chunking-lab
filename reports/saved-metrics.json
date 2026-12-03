@@ -1,0 +1,8 @@
+{
+  "examples": 6,
+  "faithfulness_mean": 0.44445441300513766,
+  "answer_relevancy_mean": 0.8663792009440003,
+  "context_precision_mean": 0.9999999999166667,
+  "context_recall_mean": 1.0,
+  "scope": "Saved document-specific model-judged examples, not a held-out benchmark."
+}
